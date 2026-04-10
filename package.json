@@ -12,9 +12,9 @@
     "preview": "electron-vite preview",
     "start": "electron .",
     "typecheck": "tsc --noEmit -p tsconfig.web.json && tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.electron.json",
-    "dist": "npm run build && electron-builder",
-    "dist:mac": "npm run build && CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --mac",
-    "dist:win": "npm run build && electron-builder --win"
+    "dist": "node scripts/build-release.mjs both",
+    "dist:mac": "node scripts/build-release.mjs mac",
+    "dist:win": "node scripts/build-release.mjs win"
   },
   "dependencies": {
     "react": "^18.3.1",

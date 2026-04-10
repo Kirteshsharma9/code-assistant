@@ -30,6 +30,12 @@ npm install
 npm run dev
 ```
 
+One-command install + run:
+
+```bash
+npm install && npm run dev
+```
+
 In the app, open **Settings** and paste your API key. Then use **Capture screen & solve** or **Cmd/Ctrl+H**.
 
 ## Scripts
